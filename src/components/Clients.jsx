@@ -2,8 +2,8 @@ import { motion } from 'framer-motion'
 import { FadeUp } from './ui/LineReveal'
 
 const CLIENTS = [
-  'Notion', 'Vercel', 'Linear', 'Stripe', 'Figma',
-  'Loom', 'Arc Browser', 'Framer', 'Raycast', 'Resend',
+  'Nexus', 'Orbit', 'Crest', 'Relay', 'Prism',
+  'Flux', 'Lumen', 'Pivot', 'Verge', 'Lens',
 ]
 
 export default function Clients() {
