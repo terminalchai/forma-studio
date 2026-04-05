@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://forma-studio.terminalchai.com/sitemap.xml
